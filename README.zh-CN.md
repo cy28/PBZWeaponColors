@@ -6,6 +6,8 @@
 
 **[查看支持的武器并下载 ↗](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)** · [更新日志](https://www.nexusmods.com/phantombladezero/mods/2199?tab=logs) · [N 网主页](https://www.nexusmods.com/phantombladezero/mods/2199)
 
+N 网提供两种下载方式。用 Vortex 管理器就点 **Mod manager download**，想自己解压安装就点 **Manual download** 下载 ZIP。
+
 按 **F9** 就能给每把武器单独选色。你可以给一把选水墨，另一把选黑红。切换武器时，刀身流光、挥刀拖尾、切换刀光和技能特效都会跟着变。招式和伤害保持原样。
 
 最初做这个 MOD，是因为我觉得乱莺剑原来的粉色和主角「魂」不太搭。以后也可能给其他武器做换色。
@@ -31,9 +33,9 @@
 ## 安装与换色
 
 1. 退出游戏，装好 [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149)。所有武器共用，装一次就够。更新时先停用同一把武器的旧包。
-2. [下载所选武器的最新安装包](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)，任选一种方式安装。
-   - **Vortex** — 先启用[游戏扩展](https://www.nexusmods.com/site/mods/2452)，再安装、启用并部署武器包。
-   - **手动安装** — 在 Steam 里右键《影之刃零》，选「管理 → 浏览本地文件」。解压每个 ZIP，把包里的 `ProjectPBZ` 文件夹和游戏目录下的同名文件夹合并。
+2. 在 [Files → Main files](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files) 找到想换色的武器，任选一种方式下载。
+   - **Mod manager download（管理器下载）** — 先在 Vortex 启用[游戏扩展](https://www.nexusmods.com/site/mods/2452)，再点 N 网的管理器下载按钮，回到 Vortex 安装、启用并部署武器包。
+   - **Manual download（手动下载）** — 下载 ZIP。在 Steam 里右键《影之刃零》，选「管理 → 浏览本地文件」。解压 ZIP，把包里的 `ProjectPBZ` 文件夹和游戏目录下的同名文件夹合并。
 3. 进游戏装备武器，按 **F9** 打开对应的换色菜单，在「配色」里选一种颜色。关掉菜单，挥一刀就能看到效果。
 
 ### 让 AI Agent 帮忙安装

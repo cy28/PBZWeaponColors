@@ -6,6 +6,8 @@
 
 **[Supported weapons and downloads ↗](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)** · [Changelog](https://www.nexusmods.com/phantombladezero/mods/2199?tab=logs) · [Nexus Mods page](https://www.nexusmods.com/phantombladezero/mods/2199)
 
+On Nexus Mods, choose **Mod manager download** to install with Vortex or **Manual download** to get the ZIP and install it yourself.
+
 Give each weapon its own color. Press **F9** to change the glow, attack trails, swap flashes and skill effects. Try Ink Wash on one weapon and Black and Red on another. Switch weapons and the effects switch colors with you. Damage and moves stay the same.
 
 I started with the Wild Oriole Sword because its pink glow didn’t quite suit Soul. I may add more weapons over time.
@@ -31,9 +33,9 @@ Your choices carry over through Soul Tempering. For example, The Fanatic’s Dru
 ## Install and play
 
 1. Close the game and install [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149) once. If you’re updating a weapon, disable its old pack first.
-2. Download the [latest pack for each weapon](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files) and choose an installation method.
-   - **Vortex** — Enable the [game extension](https://www.nexusmods.com/site/mods/2452), then install, enable and deploy the packs.
-   - **Manual** — In Steam, right-click **Phantom Blade Zero** and select **Manage → Browse local files**. Extract each ZIP and merge its `ProjectPBZ` folder with the one in the game directory.
+2. Find your weapon under [Files → Main files](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files) and choose one download option.
+   - **Mod manager download** — Enable the [game extension](https://www.nexusmods.com/site/mods/2452) in Vortex. Click **Mod manager download** on Nexus Mods, then install, enable and deploy the pack in Vortex.
+   - **Manual download** — Download the ZIP. In Steam, right-click **Phantom Blade Zero** and select **Manage → Browse local files**. Extract the ZIP and merge its `ProjectPBZ` folder with the one in the game directory.
 3. Equip the weapon, press **F9** and open its color menu. Pick a color, close the menu and try a swing.
 
 ### Prefer help from an AI Agent?
