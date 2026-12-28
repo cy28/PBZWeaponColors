@@ -31,6 +31,10 @@
 | :---: | :---: |
 | [![乱莺剑实机动图](https://github.com/user-attachments/assets/e4698b01-b06d-4b5c-9263-031653ed377f)](https://github.com/user-attachments/assets/34051c65-f45a-4aaa-839a-8f8a72fd1aa0) | [![痴者残剑实机动图](https://github.com/user-attachments/assets/d72a27b0-3987-43f1-b64f-f909f871def5)](https://github.com/user-attachments/assets/fea52a79-3b87-4f53-ac27-c22f5477097d) |
 
+| [破军 · 看视频 ↗](https://github.com/user-attachments/assets/e63a48a9-419e-431a-a06c-c8a9baef8b9b) | [妖锯 · 看视频 ↗](https://github.com/user-attachments/assets/b092aa11-f538-45a3-9863-157cc0a612e9) |
+| :---: | :---: |
+| [![破军黑红配色实机演示](https://github.com/user-attachments/assets/1a393fc3-3246-4f3f-8281-c4a0a098ed04)](https://github.com/user-attachments/assets/e63a48a9-419e-431a-a06c-c8a9baef8b9b) | [![妖锯黑红配色实机演示](https://github.com/user-attachments/assets/e0b2b388-5be6-4753-8ed0-acd69dd08863)](https://github.com/user-attachments/assets/b092aa11-f538-45a3-9863-157cc0a612e9) |
+
 ## 安装与换色
 
 1. 退出游戏，装好 [Mods Menu 1.5.0](https://www.nexusmods.com/phantombladezero/mods/149)。四把武器共用，装一次就够。更新时先停用同一把武器的旧包。
