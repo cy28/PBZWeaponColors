@@ -4,24 +4,17 @@
 
 # Weapon Flowing Colors · Phantom Blade Zero
 
-**[Download on Nexus Mods ↗](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)** · [Mod page and updates](https://www.nexusmods.com/phantombladezero/mods/2199)
+**[Supported weapons and downloads ↗](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)** · [Changelog](https://www.nexusmods.com/phantombladezero/mods/2199?tab=logs) · [Nexus Mods page](https://www.nexusmods.com/phantombladezero/mods/2199)
 
-Give each weapon its own color. Press **F9** to change the glow along the blade, the trails it leaves behind and its skill effects. You can switch colors in game without changing damage or moves.
+Give each weapon its own color. Press **F9** to change the glow, attack trails, swap flashes and skill effects. Try Ink Wash on one weapon and Black and Red on another. Switch weapons and the effects switch colors with you. Damage and moves stay the same.
 
-I made the first pack because the Wild Oriole Sword’s pink glow didn’t quite suit Soul. The collection now covers four weapons, and I may add more.
+I started with the Wild Oriole Sword because its pink glow didn’t quite suit Soul. I may add more weapons over time.
 
-## Pick your weapons
+## Choose a weapon and color
 
-On Nexus Mods, open **Files → Main files** and choose by the names below. Each pack includes all eight colors. Install one or mix and match.
+Open [Files → Main files](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files) on Nexus Mods for the current list of supported weapons. Each weapon has its own ZIP with all eight colors. Install just the ones you use. You can mix and match packs.
 
-| File on Nexus Mods | What changes |
-| --- | --- |
-| **Wild Oriole Sword** · 乱莺剑 | The main and offhand blades share a color, down to the petals, ink strokes and waves of sword energy. |
-| **The Fanatic’s Broken Blade** · 痴者残剑 | The blade, flying sword trails and bubbles when you drink match your color. The same pack covers The Fanatic’s Drunken Sword. |
-| **Armybreaker** · 破军 | The blade’s glow carries through light and heavy attacks, charged strikes, dashes and thrusts. |
-| **Fiend Saws** · 妖锯 | Both blades share one color for their glow, sweeping trails, charged attacks and Fiend-Aura. |
-
-The Wild Oriole Sword and The Fanatic’s Broken Blade both support recoloring before and after soulforging. Keep the same packs and F9 menus.
+Your choices carry over through Soul Tempering. For example, The Fanatic’s Drunken Sword uses the same pack and color menu as The Fanatic’s Broken Blade.
 
 ![Blood Red, Ink Wash, Frost Blue, Violet, Gold, Moon White, Jade, Black and Red](docs/palette.png)
 
@@ -35,11 +28,13 @@ The Wild Oriole Sword and The Fanatic’s Broken Blade both support recoloring b
 | :---: | :---: |
 | [![Armybreaker · Black and Red gameplay](https://github.com/user-attachments/assets/1a393fc3-3246-4f3f-8281-c4a0a098ed04)](https://github.com/user-attachments/assets/e63a48a9-419e-431a-a06c-c8a9baef8b9b) | [![Fiend Saws · Black and Red gameplay](https://github.com/user-attachments/assets/e0b2b388-5be6-4753-8ed0-acd69dd08863)](https://github.com/user-attachments/assets/b092aa11-f538-45a3-9863-157cc0a612e9) |
 
-## Install and choose a color
+## Install and play
 
-1. Close the game. Install [Mods Menu 1.5.0](https://www.nexusmods.com/phantombladezero/mods/149) once for all four weapons. When upgrading, disable the old pack for that weapon first.
-2. [Get your weapon packs on Nexus Mods](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files). With Vortex, enable the [game extension](https://www.nexusmods.com/site/mods/2452), then install, enable and deploy the packs. For manual installation, open **Steam → Phantom Blade Zero → Manage → Browse local files**. Extract each ZIP and merge its `ProjectPBZ` folder into the game folder.
-3. Equip a weapon, press **F9**, open its color menu and select **配色**. Close the menu and try a swing. Each weapon remembers its own color.
+1. Close the game and install [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149) once. If you’re updating a weapon, disable its old pack first.
+2. Download the [latest pack for each weapon](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files) and choose an installation method.
+   - **Vortex** — Enable the [game extension](https://www.nexusmods.com/site/mods/2452), then install, enable and deploy the packs.
+   - **Manual** — In Steam, right-click **Phantom Blade Zero** and select **Manage → Browse local files**. Extract each ZIP and merge its `ProjectPBZ` folder with the one in the game directory.
+3. Equip the weapon, press **F9** and open its color menu. Pick a color, close the menu and try a swing.
 
 ### Prefer help from an AI Agent?
 

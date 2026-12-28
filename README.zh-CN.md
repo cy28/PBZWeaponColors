@@ -4,24 +4,17 @@
 
 # 影之刃零 · 武器流光换色
 
-**[前往 N 网下载 ↗](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)** · [MOD 主页与更新记录](https://www.nexusmods.com/phantombladezero/mods/2199)
+**[查看支持的武器并下载 ↗](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)** · [更新日志](https://www.nexusmods.com/phantombladezero/mods/2199?tab=logs) · [N 网主页](https://www.nexusmods.com/phantombladezero/mods/2199)
 
-按 **F9** 就能在游戏里给每把武器单独选色。刀身流光、挥刀拖尾和技能特效会一起变色，招式和伤害保持原样。
+按 **F9** 就能给每把武器单独选色。你可以给一把选水墨，另一把选黑红。切换武器时，刀身流光、挥刀拖尾、切换刀光和技能特效都会跟着变。招式和伤害保持原样。
 
-最初做这个 MOD，是因为我觉得乱莺剑原来的粉色和主角「魂」不太搭。现在已经做了四把武器，以后可能还会给其他武器换色。
+最初做这个 MOD，是因为我觉得乱莺剑原来的粉色和主角「魂」不太搭。以后也可能给其他武器做换色。
 
-## 选你想用的武器
+## 选择武器和配色
 
-在 N 网打开 **Files → Main files**，按下表中的英文名下载。每把武器一个完整包，里面有全部八种配色。可以只装一把，也可以混装。
+打开 N 网的 [Files → Main files](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files) 就能看到目前支持的武器。每把武器一个完整的 ZIP，包含全部八种配色。只下载自己用的武器包就行，也可以同时装多个包。
 
-| 武器 | N 网文件名 | 换色效果 |
-| --- | --- | --- |
-| **乱莺剑** | Wild Oriole Sword | 主副剑的剑光和拖尾同色，花瓣、墨痕和剑气也跟着变色。 |
-| **痴者残剑** | The Fanatic’s Broken Blade | 剑光、飞剑拖尾和饮酒时的气泡一起变色。痴者醉剑沿用同一个包。 |
-| **破军** | Armybreaker | 从刀身流光到轻重击、蓄力、冲刺和突刺，刀光都跟随所选配色。 |
-| **妖锯** | Fiend Saws | 双刀共用一种配色，刀身流光、旋斩拖尾、蓄力和妖气特效同步变色。 |
-
-乱莺剑和痴者残剑在**铸魂前后都能换色**。铸魂后继续用原来的安装包和 F9 菜单就行。
+铸魂前后都能换色，原先的配色也会保留。比如痴者残剑铸魂成痴者醉剑后，仍然用同一个安装包和换色菜单。
 
 ![血红、水墨、幽蓝、幽紫、鎏金、月白、碧玉、黑红](docs/palette.png)
 
@@ -37,9 +30,11 @@
 
 ## 安装与换色
 
-1. 退出游戏，装好 [Mods Menu 1.5.0](https://www.nexusmods.com/phantombladezero/mods/149)。四把武器共用，装一次就够。更新时先停用同一把武器的旧包。
-2. [去 N 网下载武器包](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)。用 Vortex 就先启用[游戏扩展](https://www.nexusmods.com/site/mods/2452)，再安装、启用并部署。手动安装则在 Steam 里右键《影之刃零》，选「管理 → 浏览本地文件」，解压后把包里的 `ProjectPBZ` 文件夹和游戏目录下的同名文件夹合并。
-3. 进游戏装备武器，按 **F9** 打开对应的换色菜单，在「配色」里选一种颜色。关掉菜单，挥一刀就能看到效果。每把武器的选色会单独保存。
+1. 退出游戏，装好 [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149)。所有武器共用，装一次就够。更新时先停用同一把武器的旧包。
+2. [下载所选武器的最新安装包](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)，任选一种方式安装。
+   - **Vortex** — 先启用[游戏扩展](https://www.nexusmods.com/site/mods/2452)，再安装、启用并部署武器包。
+   - **手动安装** — 在 Steam 里右键《影之刃零》，选「管理 → 浏览本地文件」。解压每个 ZIP，把包里的 `ProjectPBZ` 文件夹和游戏目录下的同名文件夹合并。
+3. 进游戏装备武器，按 **F9** 打开对应的换色菜单，在「配色」里选一种颜色。关掉菜单，挥一刀就能看到效果。
 
 ### 让 AI Agent 帮忙安装
 
