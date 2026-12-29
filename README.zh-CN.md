@@ -4,7 +4,7 @@
 
 # 影之刃零 · 武器流光换色
 
-**[查看支持的武器并下载 ↗](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)** · [更新日志](https://www.nexusmods.com/phantombladezero/mods/2199?tab=logs) · [N 网主页](https://www.nexusmods.com/phantombladezero/mods/2199)
+**[查看支持的武器并下载 ↗](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)** · [N 网主页](https://www.nexusmods.com/phantombladezero/mods/2199)
 
 N 网提供两种下载方式。用 Vortex 管理器就点 **Mod manager download**，想自己解压安装就点 **Manual download** 下载 ZIP。
 
@@ -19,6 +19,12 @@ N 网提供两种下载方式。用 Vortex 管理器就点 **Mod manager downloa
 铸魂前后都能换色，原先的配色也会保留。比如痴者残剑铸魂成痴者醉剑后，仍然用同一个安装包和换色菜单。
 
 ![血红、水墨、幽蓝、幽紫、鎏金、月白、碧玉、黑红](docs/palette.png)
+
+## 血红配色实机演示
+
+![亡命斩马刀血红配色实机演示](https://github.com/user-attachments/assets/e60dd46d-8036-4e1f-b5ed-e310eb1d8ab0)
+
+[亡命斩马刀 · 观看 10 秒视频 ↗](https://github.com/user-attachments/assets/40b64980-ce96-46dc-93f7-b8e64a1b6c85) · 1080p
 
 ## 黑红配色实机演示
 
