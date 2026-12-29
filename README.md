@@ -4,7 +4,7 @@
 
 # Weapon Flowing Colors · Phantom Blade Zero
 
-**[Supported weapons and downloads ↗](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)** · [Changelog](https://www.nexusmods.com/phantombladezero/mods/2199?tab=logs) · [Nexus Mods page](https://www.nexusmods.com/phantombladezero/mods/2199)
+**[Supported weapons and downloads ↗](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)** · [Nexus Mods page](https://www.nexusmods.com/phantombladezero/mods/2199)
 
 On Nexus Mods, choose **Mod manager download** to install with Vortex or **Manual download** to get the ZIP and install it yourself.
 
@@ -19,6 +19,12 @@ Open [Files → Main files](https://www.nexusmods.com/phantombladezero/mods/2199
 Your choices carry over through Soul Tempering. For example, The Fanatic’s Drunken Sword uses the same pack and color menu as The Fanatic’s Broken Blade.
 
 ![Blood Red, Ink Wash, Frost Blue, Violet, Gold, Moon White, Jade, Black and Red](docs/palette.png)
+
+## Blood Red in action
+
+[![Outlaw Warblade · Blood Red gameplay](https://github.com/user-attachments/assets/e60dd46d-8036-4e1f-b5ed-e310eb1d8ab0)](https://github.com/user-attachments/assets/40b64980-ce96-46dc-93f7-b8e64a1b6c85)
+
+[Outlaw Warblade · Watch the 10-second video ↗](https://github.com/user-attachments/assets/40b64980-ce96-46dc-93f7-b8e64a1b6c85) · 1080p
 
 ## Black and Red in action
 
