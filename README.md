@@ -22,7 +22,7 @@ Your choices carry over through Soul Tempering. For example, The Fanatic’s Dru
 
 ## Blood Red in action
 
-[![Outlaw Warblade · Blood Red gameplay](https://github.com/user-attachments/assets/e60dd46d-8036-4e1f-b5ed-e310eb1d8ab0)](https://github.com/user-attachments/assets/40b64980-ce96-46dc-93f7-b8e64a1b6c85)
+![Outlaw Warblade · Blood Red gameplay](https://github.com/user-attachments/assets/e60dd46d-8036-4e1f-b5ed-e310eb1d8ab0)
 
 [Outlaw Warblade · Watch the 10-second video ↗](https://github.com/user-attachments/assets/40b64980-ce96-46dc-93f7-b8e64a1b6c85) · 1080p
 
