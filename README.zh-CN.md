@@ -1,32 +1,20 @@
-[![武器流光换色 · 影之刃零](docs/banner.png)](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)
-
 [English](README.md) · **简体中文**
 
 # 影之刃零 · 武器流光换色
 
-**[查看支持的武器并下载 ↗](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)** · [N 网主页](https://www.nexusmods.com/phantombladezero/mods/2199)
+每把支持的武器都可以单独设置，任选八种配色之一或透明波纹。铸魂前后，刀身流光、挥击拖尾、切换闪光和技能特效都会跟随选择变化。
 
-N 网提供两种下载方式。用 Vortex 管理器就点 **Mod manager download**，想自己解压安装就点 **Manual download** 下载 ZIP。
+[**下载主文件**](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files) · [N 网主页](https://www.nexusmods.com/phantombladezero/mods/2199)
 
-按 **F9** 就能给每把武器单独选色。你可以给一把选水墨，另一把选黑红。切换武器时，刀身流光、挥刀拖尾、切换刀光和技能特效都会跟着变。招式和伤害保持原样。
+## 实机演示
 
-最初做这个 MOD，是因为我觉得乱莺剑原来的粉色和主角「魂」不太搭。以后也可能给其他武器做换色。
-
-## 选择武器和配色
-
-打开 N 网的 [Files → Main files](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files) 就能看到目前支持的武器。每把武器一个完整的 ZIP，包含全部八种配色。只下载自己用的武器包就行，也可以同时装多个包。
-
-铸魂前后都能换色，原先的配色也会保留。比如痴者残剑铸魂成痴者醉剑后，仍然用同一个安装包和换色菜单。
-
-![血红、水墨、幽蓝、幽紫、鎏金、月白、碧玉、黑红](docs/palette.png)
-
-## 血红配色实机演示
-
-![亡命斩马刀血红配色实机演示](https://github.com/user-attachments/assets/e60dd46d-8036-4e1f-b5ed-e310eb1d8ab0)
+### 血红配色实机演示
 
 [亡命斩马刀 · 观看 10 秒视频 ↗](https://github.com/user-attachments/assets/40b64980-ce96-46dc-93f7-b8e64a1b6c85) · 1080p
 
-## 黑红配色实机演示
+![亡命斩马刀血红配色实机演示](https://github.com/user-attachments/assets/e60dd46d-8036-4e1f-b5ed-e310eb1d8ab0)
+
+### 黑红配色实机演示
 
 | [乱莺剑 · 看视频 ↗](https://github.com/user-attachments/assets/34051c65-f45a-4aaa-839a-8f8a72fd1aa0) | [痴者残剑 · 看视频 ↗](https://github.com/user-attachments/assets/fea52a79-3b87-4f53-ac27-c22f5477097d) |
 | :---: | :---: |
@@ -36,16 +24,60 @@ N 网提供两种下载方式。用 Vortex 管理器就点 **Mod manager downloa
 | :---: | :---: |
 | [![破军黑红配色实机演示](https://github.com/user-attachments/assets/1a393fc3-3246-4f3f-8281-c4a0a098ed04)](https://github.com/user-attachments/assets/e63a48a9-419e-431a-a06c-c8a9baef8b9b) | [![妖锯黑红配色实机演示](https://github.com/user-attachments/assets/e0b2b388-5be6-4753-8ed0-acd69dd08863)](https://github.com/user-attachments/assets/b092aa11-f538-45a3-9863-157cc0a612e9) |
 
-## 安装与换色
+![血红、水墨、幽蓝、幽紫、鎏金、月白、碧玉、黑红](docs/palette.png)
 
-1. 退出游戏，装好 [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149)。所有武器共用，装一次就够。更新时先停用同一把武器的旧包。
-2. 在 [Files → Main files](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files) 找到想换色的武器，任选一种方式下载。
-   - **Mod manager download（管理器下载）** — 先在 Vortex 启用[游戏扩展](https://www.nexusmods.com/site/mods/2452)，再点 N 网的管理器下载按钮，回到 Vortex 安装、启用并部署武器包。
-   - **Manual download（手动下载）** — 下载 ZIP。在 Steam 里右键《影之刃零》，选「管理 → 浏览本地文件」。解压 ZIP，把包里的 `ProjectPBZ` 文件夹和游戏目录下的同名文件夹合并。
-3. 进游戏装备武器，按 **F9** 打开对应的换色菜单，在「配色」里选一种颜色。关掉菜单，挥一刀就能看到效果。
+## 下载入口与前置
+
+**前置** [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149?tab=files)　·　**本体** [按武器选择安装包](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)
+
+首次安装时下载前置和想用的武器包，每把武器一个 ZIP，可单装或混装。每个包都含八种配色和透明波纹，无需另装波纹 MOD。前置主包已含加载器，如果已经能正常打开 Mods Menu，只需下载本体。无需另下 Optional files。
+
+在 **Files → Main files** 选一种方式。用 Vortex 点 **Mod manager download**，自己解压点 **Manual download**。同一包只装一次。
+
+[![武器流光换色 · 影之刃零](docs/banner.png)](https://www.nexusmods.com/phantombladezero/mods/2199?tab=files)
+
+## 新手安装与验证
+
+### 方式一 · Vortex 安装
+
+1. 退出游戏，在 Vortex 启用[《影之刃零》游戏扩展](https://www.nexusmods.com/site/mods/2452)。暂存目录和游戏放在同一盘，选择硬链接部署。
+2. 首次安装先在前置页点 **Mod manager download**，回到 Vortex 安装、启用并部署 Mods Menu。
+3. 在本体页对所需主文件点同一按钮，在 Vortex 安装、启用并部署。然后直接看下方的「进游戏检查」。
+
+### 方式二 · 手动安装
+
+1. **下载文件**　退出游戏。点上方前置和本体链接，在各自的 Main files 下点 **Manual download**。把下载的 ZIP 分别解压到不同的文件夹。
+2. **打开游戏文件夹**　在 Steam 库右键《影之刃零》→ 管理 → 浏览本地文件。看到 `Engine`、`platform`、`ProjectPBZ` 并排就找对了。保留这个窗口，先别点进子文件夹。
+3. **安装前置**　打开解压后的 Mods Menu，选中 `platform` 和 `ProjectPBZ` 两个文件夹，按 **Ctrl+C**。回到第 2 步的窗口，按 **Ctrl+V**，同名文件夹选合并。首次安装若提示替换已有的 `hid.dll`，先跳过该文件，按[前置作者的说明](https://www.nexusmods.com/phantombladezero/mods/149)排查。已装好前置可跳过这步。
+4. **安装本体**　打开解压后的武器包，选中 `ProjectPBZ` 文件夹，按 **Ctrl+C**。回到第 2 步的同一个窗口，按 **Ctrl+V**，选合并。每个选中的武器包都重复这一步。
+5. **进游戏使用**　启动游戏并读档，按 **F9**。改过菜单键就用自己的按键。
+
+### 进游戏检查
+
+在标题界面打开「设置」，最后一页应有双齿轮图标的 Mods Menu。读档后按 **F9**，装备已安装的武器，打开对应的换色页，例如「乱莺剑换色」。首次安装默认关闭，先打开「启用换色」，再选「配色」，关掉 F9 后挥刀。
+
+**更新安装**  更新同一把武器时先停用对应旧包，其他武器包不用动。
 
 ### 让 AI Agent 帮忙安装
 
 看不懂安装步骤的话，可以把本页和从 N 网下载的 ZIP 交给能操作你电脑的 AI Agent，告诉它你想装哪几把武器。
 
 > 请按这个页面的说明帮我安装选好的武器换色包。先确认游戏已退出，检查 Mods Menu，备份对应武器的旧文件，保留其他 MOD 和存档，装完核对文件。
+
+## 功能与按键
+
+每把武器在 F9 里单独设置。打开「启用换色」后，在「配色」里选择血红、水墨、幽蓝、幽紫、鎏金、月白、碧玉、黑红或透明波纹。关闭菜单后重新出招，无需重启。
+
+关闭换色即可还原原版并保留上次选择，重置整页也会重置配色。铸魂前后沿用同一包。开启换色时，该武器的换色设置优先于独立的「主武器透明波纹」。伤害和招式不变。
+
+## 常见问题
+
+**设置里没有 Mods Menu？** 检查游戏文件夹里有没有 `platform/steam/hid.dll` 和 `ProjectPBZ/Content/JavaScript/PBZModsMenu/bootstrap.js`。若同名文件已被占用，查看[前置排查说明](https://www.nexusmods.com/phantombladezero/mods/149)。
+
+**能打开菜单，却找不到本体？** 检查有没有多套一层 ProjectPBZ。以乱莺剑为例，脚本应在 `ProjectPBZ/Content/JavaScript/PBZModsMenu/Mods/PBZOriole/main.js`。其他武器按各自包内 README 核对。在 Load at next start 里启用被停用的项目并重启。显示 Failed 时查看 Support。
+
+没有变化？确认安装包对应当前装备的武器，并已打开「启用换色」。痴者醉剑沿用痴者残剑的包和「痴者残剑换色」菜单。
+
+## 卸载
+
+退出游戏。用 Vortex 安装的，停用本体后重新部署。手动安装只移除对应武器包内 README 的 Installed files 清单所列文件。保留其他武器包。保留共用的 Mods Menu、加载器、个人设置和存档。
